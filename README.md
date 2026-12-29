@@ -7,21 +7,9 @@ Sou o Davy, estudante de Informática para Internet no IFMS, em Naviraí (MS). D
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/odavyyy/odavyy-cam"><img src="assets/cam.png" width="100%" alt="Tela do oDavyy Cam com três câmeras"></a>
-      <p>Câmeras Wi-Fi XiongMai (iCSee) direto pela rede de casa, sem conta e sem nuvem.</p>
-      <p><a href="https://odavyyy.github.io/odavyy-cam/">Site</a> · <a href="https://github.com/odavyyy/odavyy-cam/releases/latest">Baixar</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/odavyyy/rembg-studio"><img src="assets/rembg.png" width="100%" alt="Tela do Rembg Studio removendo o fundo de uma imagem"></a>
-      <p>Remove o fundo de imagens em lote no próprio PC, com aceleração por GPU.</p>
-      <p><a href="https://odavyyy.github.io/rembg-studio/">Site</a> · <a href="https://github.com/odavyyy/rembg-studio/releases/latest">Baixar</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/odavyyy/smoove"><img src="assets/smoove.png" width="100%" alt="Editor de vídeo do Smoove"></a>
-      <p>Grava a tela com zoom automático e cursor fluido. Versão inicial.</p>
-      <p><a href="https://odavyyy.github.io/smoove/">Site</a> · <a href="https://github.com/odavyyy/smoove/releases/latest">Baixar</a></p>
+      <a href="https://github.com/odavyyy/registro-1367"><img src="assets/registro.png" width="100%" alt="Capa do jogo Registro 1367"></a>
+      <p>Terror dreamcore em primeira pessoa, com visual de PS1 e fita VHS.</p>
+      <p><a href="https://odavyyy.github.io/registro-1367/#jogo">Jogar</a> · <a href="https://odavyyy.github.io/registro-1367/download/">Baixar</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/odavyyy/baixador"><img src="assets/baixador.png" width="100%" alt="Fila de downloads do Baixador"></a>
@@ -31,9 +19,21 @@ Sou o Davy, estudante de Informática para Internet no IFMS, em Naviraí (MS). D
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/odavyyy/registro-1367"><img src="assets/registro.png" width="100%" alt="Capa do jogo Registro 1367"></a>
-      <p>Terror dreamcore em primeira pessoa, com visual de PS1 e fita VHS.</p>
-      <p><a href="https://odavyyy.github.io/registro-1367/#jogo">Jogar</a> · <a href="https://odavyyy.github.io/registro-1367/download/">Baixar</a></p>
+      <a href="https://github.com/odavyyy/rembg-studio"><img src="assets/rembg.png" width="100%" alt="Tela do Rembg Studio removendo o fundo de uma imagem"></a>
+      <p>Remove o fundo de imagens em lote no próprio PC, com aceleração por GPU.</p>
+      <p><a href="https://odavyyy.github.io/rembg-studio/">Site</a> · <a href="https://github.com/odavyyy/rembg-studio/releases/latest">Baixar</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/odavyyy/odavyy-cam"><img src="assets/cam.png" width="100%" alt="Tela do oDavyy Cam com três câmeras"></a>
+      <p>Câmeras Wi-Fi XiongMai (iCSee) direto pela rede de casa, sem conta e sem nuvem.</p>
+      <p><a href="https://odavyyy.github.io/odavyy-cam/">Site</a> · <a href="https://github.com/odavyyy/odavyy-cam/releases/latest">Baixar</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/odavyyy/smoove"><img src="assets/smoove.png" width="100%" alt="Editor de vídeo do Smoove"></a>
+      <p>Grava a tela com zoom automático e cursor fluido. Versão inicial.</p>
+      <p><a href="https://odavyyy.github.io/smoove/">Site</a> · <a href="https://github.com/odavyyy/smoove/releases/latest">Baixar</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/odavyyy/zapzap-lite"><img src="assets/zapzap.png" width="100%" alt="Conversa no ZapZap Lite"></a>

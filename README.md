@@ -21,7 +21,7 @@ Sou o Davy, estudante de Informática para Internet no IFMS, em Naviraí (MS). D
     <td width="50%" valign="top">
       <a href="https://github.com/odavyyy/smoove"><img src="assets/smoove.png" width="100%" alt="Editor de vídeo do Smoove"></a>
       <p>Grava a tela com zoom automático e cursor fluido. Versão inicial.</p>
-      <p><a href="https://github.com/odavyyy/smoove">Código</a> · <a href="https://github.com/odavyyy/smoove/releases/latest">Baixar</a></p>
+      <p><a href="https://odavyyy.github.io/smoove/">Site</a> · <a href="https://github.com/odavyyy/smoove/releases/latest">Baixar</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/odavyyy/baixador"><img src="assets/baixador.png" width="100%" alt="Fila de downloads do Baixador"></a>
